@@ -15,6 +15,8 @@ This directory hosts cleaned-up research artifacts for EDA schema V2: analysis s
 - `notebooks/` – Jupyter notebooks that recreate the published analyses, including per-PDK evolution, QoR histograms, timing summaries, and sensitivity studies.
 - `results/` – generated CSV summaries, grid plots, and other artifacts (baseline grids, correlation plots, timing pathway compositions) produced by the pipeline.
 
+> **Note (2026-12-08):** `results/` and the notebook outputs were regenerated from the rebuilt dataset `eda-schema-db.full`. That dataset was rebuilt from the EDA-Schema-V2 raw ORFS flows with the `v2.1-openroad-pin` extraction. It differs from the originally published V2 DB in several ways. For example, the IHP130 `jpeg` flows in the original DB were a copy of `ethernet`, and that copy is fixed here. As a result, the figures here do not exactly match the ones in the paper.
+
 
 ### Running experiments
 
